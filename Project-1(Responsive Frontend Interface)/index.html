@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arché Studio — Interfaces built to adapt</title>
+<meta name="description" content="A responsive frontend interface for a design studio, built with semantic HTML5, CSS Grid/Flexbox and vanilla JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ===== HEADER / NAV (branding + wayfinding) ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="Arché Studio, home">
+      Arché<span>Studio</span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Start a project</a></li>
+      </ul>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== MAIN (core narrative) ===== -->
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital Craftsmanship</p>
+        <h1>Interfaces built to bend, <em>never</em> break.</h1>
+        <p class="hero-sub">We design and build responsive product interfaces — one flexible layout, mobile to desktop, no separate designs to maintain.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">View the work</a>
+          <a class="btn btn-ghost" href="#contact">Start a project</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>32</dt><dd>Interfaces shipped</dd></div>
+          <div><dt>100%</dt><dd>Responsive by default</dd></div>
+          <div><dt>3</dt><dd>Breakpoints, zero hacks</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <img src="https://picsum.photos/seed/arche-hero-main/900/700" alt="" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PROJECT GRID (distributable content units) -->
+  <section class="work" id="work">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Selected work</p>
+        <h2>Every project, one flexible frame.</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="product">Product</button>
+        <button class="filter-btn" data-filter="brand">Brand</button>
+      </div>
+    </div>
+
+    <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 6 projects</p>
+
+    <div class="project-grid" id="projectGrid">
+
+      <article class="project-card" data-category="web">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/northfield-bank/600/400" alt="Northfield Bank dashboard interface preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Web</p>
+          <h3>Northfield Bank</h3>
+          <p>A mobile-first banking dashboard rebuilt around a single responsive grid.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="product">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/loom-reader/600/400" alt="Loom Reader app interface preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Product</p>
+          <h3>Loom Reader</h3>
+          <p>A reading app interface with fluid typography that scales with the viewport.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="brand">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/moss-and-co/600/400" alt="Moss & Co. brand identity preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Brand</p>
+          <h3>Moss & Co.</h3>
+          <p>A warm, grounded visual identity carried across web, packaging and print.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/estuary-travel/600/400" alt="Estuary Travel booking flow preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Web</p>
+          <h3>Estuary Travel</h3>
+          <p>A booking flow that collapses from a three-column layout to a single stack.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="product">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/pinwheel-tasks/600/400" alt="Pinwheel Tasks board interface preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Product</p>
+          <h3>Pinwheel Tasks</h3>
+          <p>A task board with keyboard-first interactions and full WCAG focus support.</p>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="brand">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/harbor-and-pine/600/400" alt="Harbor & Pine restaurant site preview" loading="lazy" width="600" height="400">
+        </div>
+        <div class="card-body">
+          <p class="tag">Brand</p>
+          <h3>Harbor & Pine</h3>
+          <p>A restaurant site built semantic-first so the menu reads cleanly for screen readers.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <p class="eyebrow">How we work</p>
+    <h2>Three pillars, every project.</h2>
+    <div class="process-grid">
+      <article class="process-card">
+        <span class="process-num">01</span>
+        <h3>Discover</h3>
+        <p>Research first. We map what people say, think, do and feel before a single wireframe.</p>
+      </article>
+      <article class="process-card">
+        <span class="process-num">02</span>
+        <h3>Build</h3>
+        <p>Semantic HTML, then CSS Grid for structure and Flexbox for components. Mobile-first, always.</p>
+      </article>
+      <article class="process-card">
+        <span class="process-num">03</span>
+        <h3>Audit</h3>
+        <p>Every layout is checked against real breakpoints, contrast ratios and keyboard navigation.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div>
+        <p class="eyebrow">About the studio</p>
+        <h2>The web is a dynamic, inclusive information system.</h2>
+        <p>We treat responsive design as the default, not an add-on. One codebase, one set of components, styled to adapt from a phone in one hand to a widescreen monitor — without ever feeling like a compromise on either end.</p>
+      </div>
+      <ul class="about-list">
+        <li><strong>Semantic-first</strong> markup so the page structure works for screen readers and search engines alike.</li>
+        <li><strong>No frameworks</strong> — fundamentals only, so every line of CSS is there on purpose.</li>
+        <li><strong>Accessible by default</strong> — visible focus states, sufficient contrast, reduced-motion support.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Tell us about your interface.</h2>
+        <p>Send a few lines about the project and we'll reply within two working days.</p>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <p class="field-error" id="nameError" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <p class="field-error" id="emailError" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="message">Project details</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <p class="field-error" id="messageError" aria-live="polite"></p>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER (terminal metadata) ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#top" class="logo logo-footer">Arché<span>Studio</span></a>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="copyright">&copy; <span id="year"></span> Arché Studio. Built with semantic HTML, CSS Grid &amp; vanilla JS.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
